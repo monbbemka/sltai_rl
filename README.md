@@ -10,13 +10,15 @@ wildfire/
 └── sltai_rl/
 ```
 
+The `wildfire-env` repository can be found under https://github.com/aisystems-lab/wildfire-env.
+Clone it via https with `https://github.com/aisystems-lab/wildfire-env.git"` or with ssh via `git@github.com:aisystems-lab/wildfire-env.git`.
+
+
+
 Then install dependencies and `firecastrl-env`:
 
 ```bash
 cd sltai_rl
 uv sync
-uv pip install -e ../wildfire-env
 ```
 
-> Run `uv sync` **before** `uv pip install -e ../wildfire-env` (otherwise `uv sync` will uninstall `firecastrl-env`).
-> If you re-run `uv sync` later to update dependencies, use `uv sync --inexact` or re-run `uv pip install -e ../wildfire-env`.

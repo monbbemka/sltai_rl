@@ -10,9 +10,13 @@ dependencies = [
     "numpy>=1.25,<2",
     "torch>=2.2.2",
     "tqdm>=4.70.2",
+    "firecastrl-env",
 ]
 
 [dependency-groups]
 dev = [
     "ipykernel>=7.4.0",
 ]
+
+[tool.uv.sources]
+firecastrl-env = { path = "../wildfire-env", editable = true }
